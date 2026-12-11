@@ -29,7 +29,7 @@ This project focuses on digitizing building footprints in Guntur, Andhra Pradesh
 A GIS dataset containing digitized building footprints and a final map visualization.
 ## Map Preview
 
-![Guntur Building Footprint Map](Guntur_Building_Foothprints.png.png)
+![Guntur Building Footprint Map](Guntur_Building_Footprints.png.png)
 
 ## Author
 Bindu Madhavi
